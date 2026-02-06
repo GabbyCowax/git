@@ -1,0 +1,560 @@
+/*Global Styling*/
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+/*Styling My Navigation Bar*/
+header{
+    position: sticky;
+    top: 0%;
+    background-color: rgb(31, 129, 215);
+}
+nav{
+    display: flex;
+    margin: auto;
+    width: 100%;
+    min-height: 5vh;
+    align-items: center;
+    justify-content: space-between;
+}
+.Navigation{
+    display: flex;
+    align-items: center;
+    color: white;
+    transition: transform 0.3s ease-in-out,width 0.3s ease-in-out,height 0.3s ease-in-out;
+}
+.Navigation h1{
+    padding: 0.4rem 0.3rem;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.Navigation{
+    flex-grow: 2;
+}
+.Navigation ol{
+    flex-grow: 3;
+    list-style: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.Navigation a{
+    text-decoration: none;
+    color: white;
+}
+
+.Nave{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-grow: 4; 
+    transition: transform 0.3s ease-in-out, color 0.3s ease-in-out;  
+}
+.Nave a:hover{
+  transform: scale(1.00);
+  color: rgba(0, 0, 0, 0.404);
+}
+.Nave button{
+    padding: 0.4rem  0.4rem;
+    font-family: fantasy;
+    background-color: rgb(31, 129, 215);
+    border-radius: 5px;
+}
+.Nave select{
+    list-style: none;
+}
+
+/*Styling My Home Section(Introduction)*/
+.Intro{
+  background: linear-gradient(rgba(33, 63, 88, 0.395)), url('gallary/FLOWER.jpg');
+  background-size: cover;
+  width: 100%;
+  min-height: 70vh;
+}
+
+.Intro_Container{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 1rem;
+}
+.Intro1{
+  width: 40%;
+  min-height: 50vh;
+}
+.Intro h1{
+  color: white;
+  font-size: xx-large;
+}
+.Intro p{
+  margin-top: 0.5rem;
+  color: white;
+  text-decoration: none;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.Intro1 button{
+  padding: 0.5rem 1rem;
+  margin-left: 1rem;
+  border-color: rgb(24, 129, 220);
+  font-size: smaller;
+  color: white;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  background-color: rgb(21, 132, 229);
+}
+.Intro1 a{
+  text-decoration: none;
+  color: #fff;
+}
+.Intro1 h2{
+  padding: 0.4rem;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: xx-large;
+  color: white;
+  padding: 0rem 1rem;
+}
+.Intro2{
+  width: 40%;
+  min-height: 45vh;
+  margin-bottom: 1rem;
+}
+.Intro2 img{
+  border-radius: 5px;
+}
+.Intro h4{
+  margin-left: 5rem;
+  padding: 0.5rem;
+  font-size: large;
+  color: white;
+}
+
+/*Styling An About Section In Addition*/
+#About{
+  width: 100%;
+  min-height: 60vh;
+}
+#About_Container{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 90%;
+  min-height: 40vh;
+  margin: auto;
+  transition: transform 0.3s ease-in-out;
+}
+#About1{
+  width: 45%;
+  min-height: 60vh;
+  border-radius: 5px;
+}
+#About1:hover{
+  transform: scale(1.008);
+}
+#About2:hover{
+  transform: scale(1.008);
+}
+#About1 img{
+  border-radius: 4px;
+}
+#About2{
+  width: 45%;
+  min-height: 60vh;
+  background-color: rgb(31, 129, 215);
+  border-radius: 4px;
+}
+
+#About2 h2{
+  padding: 0.5rem 1rem;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: white;
+  background: rgb(31, 129, 215);
+  border-radius: 5px;
+}
+#About2 div p{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: white;
+  background-color: rgb(31, 129, 215);
+}
+#About div{
+  border-radius: 4px;
+}
+#About2 button{
+  padding: 0.2rem 1rem;
+  margin-left: 1rem;
+  background-color: rgb(31, 129, 215);
+  border-radius: 4px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: white;
+}
+#About p{
+  padding: 0.5rem 1rem;
+}
+/*Styling Our Service Section*/
+.Service{
+  width: 100%;
+  min-height: 140vh;
+}
+.Service_container{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 95%;
+  min-height: 75vh;
+  margin: auto;
+  transition: transform 0.3s ease-in-out;
+}
+.Service1 {
+  width: 40%;
+  min-height: 60vh;
+  background-color: rgb(31, 129, 215);
+  border-radius: 6px;
+}
+.Service1:hover{
+  transform: scale(1.008);
+}
+.Service1 h2{
+  padding: 0.5rem 10rem;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: #fff;
+}
+.Service1  p,h1{
+  padding: 1rem;
+  color: white;
+}
+.Service2{
+  width: 40%;
+  min-height: 60vh;
+}
+.Service2 :hover{
+  transform: scale(1.008);
+}
+.Service2 img{
+  border-radius: 5px;
+}
+.Service_container1{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.Service3{
+  width: 30%;
+  min-height: 55vh;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  box-shadow: 2px 2px 2px 2px;
+  background-color: rgb(31, 129, 215);
+  color: #fff;
+  border-radius: 6px;  
+}
+.Service3 img{
+  padding: 1rem;
+  margin-left: 9rem;
+}
+.Service3 h2{
+  margin-left: 5rem;
+  margin-top: 2rem;
+  color: #fff;
+}
+.Service3 p{
+  padding: 0rem 1.5rem;
+}
+.Service4{
+  width: 30%;
+  min-height: 55vh;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  box-shadow: 2px 2px 2px 2px;
+  background-color: rgb(31, 129, 215);
+  color: #fff;
+  border-radius: 6px;
+}
+.Service4 img{
+  padding: 1rem;
+  margin-left: 9rem;
+}
+.Service4 h2{
+  margin-left: 5rem;
+  margin-top: 2rem;
+}
+.Service4 p{
+  padding: 0rem 1.5rem;
+}
+.Service5{
+  width: 30%;
+  min-height: 55vh;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  box-shadow: 2px 2px 2px 2px;
+  background-color: rgb(31, 129, 215);
+  color: #fff;
+  border-radius: 6px;
+}
+.Service5 h2{
+  margin-left: 5rem;
+  margin-top: 2rem;
+}
+.Service5 p{
+  padding: 0rem 1.5rem;
+}
+
+/*Addition Of Styling To Services*/
+.Additional{
+  width: 100%;
+  min-height: 80vh;
+}
+.Additional_Container{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 90%;
+  min-height: 60vh;
+  margin: auto;
+  transition: transform 0.3s ease-in-out;
+}
+.Addition1{
+  width: 40%;
+  min-height: 60vh;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  box-shadow: 2px 2px 2px 2px;
+  background-color: rgb(31, 129, 215);
+  color: #fff;
+  border-radius: 6px;
+}
+.Addition1:hover{
+  transform: scale(1.008);
+}
+.Addition1 h3,h2{
+  padding: 0.5rem 1rem;
+}
+.Addition1 h4,p{
+  padding: 0.5rem 1rem;
+}
+.Addition2{
+  width: 40%;
+  min-height: 60vh;
+}
+.Addition2:hover{
+  transform: scale(1.008);
+}
+.Addition2 img{
+  border-radius: 5px;
+}
+/* Styling The Features Of Banking Site*/
+
+
+/*Styling What People Say About Us */
+.Text{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.About{
+  width: 100%;
+  min-height: 70vh;
+}
+
+.About_Container{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 95%;
+  min-height: 40vh;
+  margin: auto;
+  transition: transform 0.3s ease-in-out;
+}
+
+.About_us{
+  width: 40%;
+  min-height: 50vh;
+  padding: 1.5rem;
+  box-shadow: 2px 2px 2px 2px;
+  background-color: rgb(31, 129, 215);
+  color: white;
+  border-radius: 6px; 
+}
+.About_us:hover{
+  transform: scale(1.008);
+}
+.About_us img{
+  margin-left: 12rem;
+  border-radius: 20px;
+}
+
+.About_us h4,sub{
+  margin-left: 10rem;
+  padding: 0.2rem;
+}
+.About_us h5{
+  margin-left: 8rem;
+
+}
+.About_us1{
+  width: 40%;
+  min-height: 50vh;
+  padding: 1.5rem;
+  box-shadow: 2px 2px 2px 2px;
+  background-color: rgb(31, 129, 215);
+  color: #fff;
+  border-radius: 6px;
+}
+.About_us1:hover{
+  transform: scale(1.008);
+}
+.About_us1 img{
+  margin-left: 10rem;
+  border-radius: 20px;
+}
+.About_us1 h4,sub{
+  margin-left: 10rem;
+  padding: 0.2rem;
+}
+.About_us1 h5{
+  margin-left: 8rem;
+}
+/*Styling the bank footer*/
+.footer {
+  background: rgb(31, 129, 215);
+  color: #fff;
+  padding: 40px 0 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 220px;
+  margin: 0 15px;
+}
+
+.footer-column h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.footer-column p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #ccc;
+  transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+  color: #00aaff;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+  font-size: 16px;
+  color: #ccc;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #00aaff;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 10px;
+  font-size: 14px;
+}
+/* Responsive Media Queries */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  header nav {
+    gap: 10px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Mobile Phones */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  header nav {
+    flex-direction: column;
+    width: 100%;
+    display: none;
+    background: #0077cc;
+    padding: 10px 0;
+  }
+
+  header nav.active {
+    display: flex;
+  }
+
+  #hamburger {
+    display: block;
+    font-size: 26px;
+    cursor: pointer;
+  }
+
+  .Intro {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .he {
+    margin-bottom: 20px;
+  }
+
+  .Intro {
+    flex-direction: column;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 480px) {
+  header .logo {
+    font-size: 18px;
+  }
+
+  header .login-btn {
+    padding: 4px 10px;
+    font-size: 14px;
+  }
+
+  .hero-text h1 {
+    font-size: 20px;
+  }
+
+  .section {
+    padding: 20px 10px;
+  }
+}
+
+
+
+
+
+
+
+
